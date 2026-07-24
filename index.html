@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jorge Del Río · Chef de Partie · Cuarto Frío · Pescados · Nikkei</title>
-<meta name="description" content="Portafolio profesional de Jorge Del Río, Chef de Partie especializado en Cuarto Frío, pescados y fusión Nikkei.">
+<title data-i18n="meta.title">Jorge Del Río · Chef de Partie · Cuarto Frío · Pescados · Nikkei</title>
+<meta name="description" data-i18n-attr="content:meta.description" content="Portafolio profesional de Jorge Del Río, Chef de Partie especializado en Cuarto Frío, pescados y fusión Nikkei.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Georgia&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
@@ -13,133 +13,158 @@
 
 <header class="site-header">
   <div class="logo">JDR</div>
-  <nav class="site-nav">
-    <a href="#perfil">Perfil</a>
-    <a href="#especialidades">Especialidades</a>
-    <a href="#galeria">Galería</a>
-    <a href="#contacto">Contacto</a>
-  </nav>
+  <div class="header-right">
+    <nav class="site-nav">
+      <a href="#perfil" data-i18n="nav.perfil">Perfil</a>
+      <a href="#especialidades" data-i18n="nav.especialidades">Especialidades</a>
+      <a href="#galeria" data-i18n="nav.galeria">Galería</a>
+      <a href="#contacto" data-i18n="nav.contacto">Contacto</a>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Idioma / Language / Langue">
+      <button type="button" class="lang-btn active" data-lang="es">ES</button>
+      <button type="button" class="lang-btn" data-lang="en">EN</button>
+      <button type="button" class="lang-btn" data-lang="fr">FR</button>
+    </div>
+    <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" data-i18n-attr="aria-label:menu.open" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
 </header>
+
+<div class="mobile-nav" id="mobileNav" aria-hidden="true">
+  <button type="button" class="mobile-nav-close" id="mobileNavClose" data-i18n-attr="aria-label:menu.close" aria-label="Cerrar menú">&times;</button>
+  <div class="lang-switch lang-switch-mobile" role="group" aria-label="Idioma / Language / Langue">
+    <button type="button" class="lang-btn active" data-lang="es">ES</button>
+    <button type="button" class="lang-btn" data-lang="en">EN</button>
+    <button type="button" class="lang-btn" data-lang="fr">FR</button>
+  </div>
+  <nav class="mobile-nav-links">
+    <a href="#perfil" data-i18n="nav.perfil">Perfil</a>
+    <a href="#especialidades" data-i18n="nav.especialidades">Especialidades</a>
+    <a href="#galeria" data-i18n="nav.galeria">Galería</a>
+    <a href="#contacto" data-i18n="nav.contacto">Contacto</a>
+  </nav>
+</div>
 
 <section class="hero">
   <img class="hero-img" src="assets/ostion-bowl.jpg" alt="Tiradito chicharrón de ostión" loading="eager">
   <div class="hero-overlay"></div>
   <div class="hero-content">
-    <div class="eyebrow">Chef de Partie · Cuarto Frío · Pescados · Nikkei</div>
+    <div class="eyebrow" data-i18n="hero.eyebrow">Chef de Partie · Cuarto Frío · Pescados · Nikkei</div>
     <h1>Jorge<br><span class="italic">Del Río</span></h1>
-    <p class="hero-tagline">Del mar a la mesa con precisión: la técnica del frío al servicio del alma del Pacífico.</p>
+    <p class="hero-tagline" data-i18n="hero.tagline">Precisión, frescura y técnica en cada plato.</p>
   </div>
 </section>
 
 <section id="perfil" class="perfil">
-  <div class="section-label">01 — Perfil</div>
+  <div class="section-label" data-i18n="perfil.label">01 — Perfil</div>
   <div class="perfil-grid">
-    <blockquote class="perfil-quote">&#8220;En cada plato viaja Latinoamérica: el ají que arde, la lima que despierta y el mar del Pacífico servido con memoria y con las manos.&#8221;</blockquote>
+    <blockquote class="perfil-quote" data-i18n="perfil.quote">&#8220;En cada plato viaja Latinoamérica: el ají que arde, la lima que despierta y el mar del Pacífico servido con memoria y con las manos.&#8221;</blockquote>
     <div class="perfil-body">
-      <p>Chef de Partie con más de <strong>10 años</strong> en gastronomía de alta exigencia. Mi trayectoria une una sólida formación académica en el IAG de Buenos Aires con años de inmersión culinaria por Latinoamérica —Perú, Colombia, Ecuador y Bolivia—.</p>
-      <p>Especialista en <strong>cocina fría (Cuarto Frío)</strong>, trabajo fino con pescados frescos y creaciones peruano-Nikkei. Combino dominio técnico, cumplimiento estricto de HACCP y temple para los servicios de alto ritmo.</p>
+      <p data-i18n-html="perfil.body1">Chef de Partie con más de <strong>10 años</strong> en gastronomía de alta exigencia. Mi trayectoria une una sólida formación académica en el IAG de Buenos Aires con años de inmersión culinaria por Latinoamérica —Perú, Colombia, Ecuador y Bolivia—.</p>
+      <p data-i18n-html="perfil.body2">Especialista en <strong>cocina fría (Cuarto Frío)</strong>, trabajo fino con pescados frescos y creaciones peruano-Nikkei. Combino dominio técnico, cumplimiento estricto de HACCP y temple para los servicios de alto ritmo.</p>
     </div>
   </div>
 </section>
 
 <section id="especialidades" class="especialidades">
-  <div class="section-label">02 — Especialidades</div>
+  <div class="section-label" data-i18n="especialidades.label">02 — Especialidades</div>
   <ul class="skills-list">
-    <li><span class="skill-n">01</span><span class="skill-t">Cocina Fría &amp; Cuarto Frío</span></li>
-    <li><span class="skill-n">02</span><span class="skill-t">Pescados, Ceviches &amp; Tiraditos</span></li>
-    <li><span class="skill-n">03</span><span class="skill-t">Fusión Nikkei &amp; emplatado de precisión</span></li>
-    <li><span class="skill-n">04</span><span class="skill-t">Normas HACCP · cadena de frío</span></li>
-    <li><span class="skill-n">05</span><span class="skill-t">Gestión de inventarios &amp; mermas</span></li>
-    <li><span class="skill-n">06</span><span class="skill-t">Liderazgo de equipo bajo presión</span></li>
+    <li><span class="skill-n">01</span><span class="skill-t" data-i18n="skill.1">Cocina Fría &amp; Cuarto Frío</span></li>
+    <li><span class="skill-n">02</span><span class="skill-t" data-i18n="skill.2">Pescados, Ceviches &amp; Tiraditos</span></li>
+    <li><span class="skill-n">03</span><span class="skill-t" data-i18n="skill.3">Fusión Nikkei &amp; emplatado de precisión</span></li>
+    <li><span class="skill-n">04</span><span class="skill-t" data-i18n="skill.4">Normas HACCP · cadena de frío</span></li>
+    <li><span class="skill-n">05</span><span class="skill-t" data-i18n="skill.5">Gestión de inventarios &amp; mermas</span></li>
+    <li><span class="skill-n">06</span><span class="skill-t" data-i18n="skill.6">Liderazgo de equipo bajo presión</span></li>
   </ul>
 </section>
 
 <section id="galeria" class="galeria">
   <div class="galeria-head">
     <div>
-      <div class="section-label">03 — Galería</div>
-      <div class="galeria-title">Selección de autor</div>
+      <div class="section-label" data-i18n="galeria.label">03 — Galería</div>
+      <div class="galeria-title" data-i18n="galeria.title">Selección de autor</div>
     </div>
-    <div class="galeria-sub">Pescados Capitales · Santiago</div>
+    <div class="galeria-sub" data-i18n="galeria.sub">Pescados Capitales · Santiago</div>
   </div>
   <div class="galeria-grid">
     <figure class="dish">
-      <img src="assets/ostion-bowl.jpg" alt="Tiradito chicharrón de ostión" loading="lazy">
+      <img src="assets/ostion-bowl.jpg" alt="Tiradito chicharrón de ostión" loading="lazy" data-key="dish.1">
       <figcaption>
-        <span class="dish-tag">Cuarto Frío</span>
-        <span class="dish-name">Tiradito chicharrón de ostión</span>
+        <span class="dish-tag" data-i18n="dish.1.tag">Cuarto Frío</span>
+        <span class="dish-name" data-i18n="dish.1.name">Tiradito chicharrón de ostión</span>
       </figcaption>
     </figure>
     <figure class="dish">
-      <img src="assets/tiradito-salmon.png" alt="Tiradito de salmón Nikkei" loading="lazy">
+      <img src="assets/tiradito-salmon.jpg" alt="Tiradito de salmón Nikkei" loading="lazy" data-key="dish.2">
       <figcaption>
-        <span class="dish-tag">Cuarto Frío · Nikkei</span>
-        <span class="dish-name">Tiradito de salmón Nikkei</span>
+        <span class="dish-tag" data-i18n="dish.2.tag">Cuarto Frío · Nikkei</span>
+        <span class="dish-name" data-i18n="dish.2.name">Tiradito de salmón Nikkei</span>
       </figcaption>
     </figure>
     <figure class="dish">
-      <img src="assets/soberbia.jpg" alt="Soberbia — pescado sobre risotto" loading="lazy">
+      <img src="assets/soberbia.jpg" alt="Soberbia — pescado sobre risotto" loading="lazy" data-key="dish.3">
       <figcaption>
-        <span class="dish-tag">Plato de autor</span>
-        <span class="dish-name">Soberbia — pescado sobre risotto</span>
+        <span class="dish-tag" data-i18n="dish.3.tag">Plato de autor</span>
+        <span class="dish-name" data-i18n="dish.3.name">Soberbia — pescado sobre risotto</span>
       </figcaption>
     </figure>
     <figure class="dish">
-      <img src="assets/causa.jpg" alt="Causa de camarón y langostino" loading="lazy">
+      <img src="assets/causa.jpg" alt="Causa de camarón y langostino" loading="lazy" data-key="dish.4">
       <figcaption>
-        <span class="dish-tag">Cuarto Frío · Perú</span>
-        <span class="dish-name">Causa de camarón y langostino</span>
+        <span class="dish-tag" data-i18n="dish.4.tag">Cuarto Frío · Perú</span>
+        <span class="dish-name" data-i18n="dish.4.name">Causa de camarón y langostino</span>
       </figcaption>
     </figure>
     <figure class="dish">
-      <img src="assets/ceviche.jpg" alt="Cebiche peruano" loading="lazy">
+      <img src="assets/ceviche.jpg" alt="Cebiche peruano" loading="lazy" data-key="dish.5">
       <figcaption>
-        <span class="dish-tag">Cuarto Frío · Perú</span>
-        <span class="dish-name">Cebiche peruano</span>
+        <span class="dish-tag" data-i18n="dish.5.tag">Cuarto Frío · Perú</span>
+        <span class="dish-name" data-i18n="dish.5.name">Cebiche peruano</span>
       </figcaption>
     </figure>
     <figure class="dish">
-      <img src="assets/maki-salmon.jpg" alt="Makis de autor" loading="lazy">
+      <img src="assets/maki-salmon.jpg" alt="Makis de autor" loading="lazy" data-key="dish.6">
       <figcaption>
-        <span class="dish-tag">Nikkei</span>
-        <span class="dish-name">Makis de autor</span>
+        <span class="dish-tag" data-i18n="dish.6.tag">Nikkei</span>
+        <span class="dish-name" data-i18n="dish.6.name">Makis de autor</span>
       </figcaption>
     </figure>
     <figure class="dish">
-      <img src="assets/maki-chips.jpg" alt="Maki crocante" loading="lazy">
+      <img src="assets/maki-chips.jpg" alt="Maki crocante" loading="lazy" data-key="dish.7">
       <figcaption>
-        <span class="dish-tag">Nikkei</span>
-        <span class="dish-name">Maki crocante</span>
+        <span class="dish-tag" data-i18n="dish.7.tag">Nikkei</span>
+        <span class="dish-name" data-i18n="dish.7.name">Maki crocante</span>
       </figcaption>
     </figure>
   </div>
 </section>
 
 <section id="trayectoria" class="trayectoria">
-  <div class="section-label">04 — Trayectoria</div>
+  <div class="section-label" data-i18n="trayectoria.label">04 — Trayectoria</div>
   <ol class="experience-list">
     <li>
-      <div class="exp-period">Sept 2024 — Presente</div>
+      <div class="exp-period" data-i18n="exp.1.period">Sept 2024 — Presente</div>
       <div class="exp-body">
-        <div class="exp-role">Chef de Partie · Cocina Fría &amp; Pescados</div>
-        <div class="exp-place">Pescados Capitales · Santiago</div>
-        <p class="exp-notes">Cuarto Frío: corte fino de precisión, marinados y emplatado de alta gama —ceviches, tiraditos, tartares—. Liderazgo de la partida fría en servicios de alto volumen y control de la cadena de frío bajo HACCP.</p>
+        <div class="exp-role" data-i18n="exp.1.role">Chef de Partie · Cocina Fría &amp; Pescados</div>
+        <div class="exp-place" data-i18n="exp.1.place">Pescados Capitales · Santiago</div>
+        <p class="exp-notes" data-i18n="exp.1.notes">Cuarto Frío: corte fino de precisión, marinados y emplatado de alta gama —ceviches, tiraditos, tartares—. Liderazgo de la partida fría en servicios de alto volumen y control de la cadena de frío bajo HACCP.</p>
       </div>
     </li>
     <li>
-      <div class="exp-period">Jun 2023 — Abr 2024</div>
+      <div class="exp-period" data-i18n="exp.2.period">Jun 2023 — Abr 2024</div>
       <div class="exp-body">
-        <div class="exp-role">Chef de Cocina Fría (Cuarto Frío)</div>
-        <div class="exp-place">AliService · Santiago</div>
-        <p class="exp-notes">Creación y estandarización de recetas, fichas técnicas, gestión de abastecimiento y producción de precisión a gran escala.</p>
+        <div class="exp-role" data-i18n="exp.2.role">Chef de Cocina Fría (Cuarto Frío)</div>
+        <div class="exp-place" data-i18n="exp.2.place">AliService · Santiago</div>
+        <p class="exp-notes" data-i18n="exp.2.notes">Creación y estandarización de recetas, fichas técnicas, gestión de abastecimiento y producción de precisión a gran escala.</p>
       </div>
     </li>
     <li>
-      <div class="exp-period">2016 — 2022</div>
+      <div class="exp-period" data-i18n="exp.3.period">2016 — 2022</div>
       <div class="exp-body">
-        <div class="exp-role">Investigación culinaria itinerante &amp; eventos</div>
-        <div class="exp-place">Perú · Ecuador · Colombia · Bolivia</div>
-        <p class="exp-notes">Estudio de gastronomías locales y técnicas tradicionales de corte, marinado y conservación de pescados. Catering y banquetes de gran formato.</p>
+        <div class="exp-role" data-i18n="exp.3.role">Investigación culinaria itinerante &amp; eventos</div>
+        <div class="exp-place" data-i18n="exp.3.place">Perú · Ecuador · Colombia · Bolivia</div>
+        <p class="exp-notes" data-i18n="exp.3.notes">Estudio de gastronomías locales y técnicas tradicionales de corte, marinado y conservación de pescados. Catering y banquetes de gran formato.</p>
       </div>
     </li>
   </ol>
@@ -147,15 +172,31 @@
 
 <footer id="contacto" class="contacto">
   <div class="contacto-title">
-    <div class="section-label">Trabajemos juntos</div>
-    <h2>Hablemos de<br><span class="italic">cocina.</span></h2>
+    <div class="section-label" data-i18n="contacto.label">Trabajemos juntos</div>
+    <h2 data-i18n-html="contacto.heading">Hablemos de<br><span class="italic">cocina.</span></h2>
   </div>
   <div class="contacto-info">
-    <div>Santiago, Chile · con movilidad</div>
+    <div data-i18n="contacto.loc">Santiago, Chile · con movilidad</div>
     <div><a href="tel:+56935421136">+56 9 3542 1136</a></div>
     <div class="contacto-email"><a href="mailto:jdrprofesionalgastronomico@gmail.com">jdrprofesionalgastronomico@gmail.com</a></div>
   </div>
 </footer>
 
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+  <button type="button" class="lightbox-close" id="lightboxClose" data-i18n-attr="aria-label:lightbox.close" aria-label="Cerrar">&times;</button>
+  <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" data-i18n-attr="aria-label:lightbox.prev" aria-label="Anterior">&#8249;</button>
+  <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" data-i18n-attr="aria-label:lightbox.next" aria-label="Siguiente">&#8250;</button>
+  <div class="lightbox-stage" id="lightboxStage">
+    <img class="lightbox-img" id="lightboxImg" src="" alt="">
+  </div>
+  <div class="lightbox-caption">
+    <span class="lightbox-tag" id="lightboxTag"></span>
+    <span class="lightbox-name" id="lightboxName"></span>
+  </div>
+</div>
+
+<script src="js/i18n.js"></script>
+<script src="js/lightbox.js"></script>
+<script src="js/nav.js"></script>
 </body>
 </html>
