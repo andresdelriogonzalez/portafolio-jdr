@@ -156,8 +156,13 @@ button {
     display: none;
   }
 
-  .header-right .lang-switch {
-    display: none;
+  .header-right {
+    gap: 12px;
+  }
+
+  .header-right .lang-btn {
+    padding: 5px 9px;
+    font-size: 10px;
   }
 
   .menu-toggle {
